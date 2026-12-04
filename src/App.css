@@ -1,0 +1,433 @@
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  box-shadow: 0 3px 18px rgba(27,55,89,.07);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #1769aa;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand-icon {
+  font-size: 29px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-links a {
+  padding: 10px 15px;
+  border-radius: 9px;
+  color: #53647a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: #e8f3fc;
+  color: #1769aa;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.page {
+  animation: appear .25s ease-out;
+}
+
+@keyframes appear {
+  from {
+    opacity: .65;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  width: min(1100px, 88%);
+  margin: 45px auto;
+}
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #1681cb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+h1 {
+  margin: 8px 0 10px;
+  font-size: clamp(30px, 4vw, 40px);
+}
+
+.muted {
+  color: #718096;
+  line-height: 1.7;
+}
+
+.controls {
+  display: grid;
+  gap: 7px;
+  min-width: 230px;
+}
+
+.controls label,
+.form-field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #45566e;
+}
+
+.controls select,
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #d7e0eb;
+  border-radius: 9px;
+  background: white;
+  color: #24344d;
+}
+
+.controls select:focus,
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 3px solid rgba(23,105,170,.15);
+  border-color: #398bc8;
+}
+
+/* Current weather */
+
+.current-weather {
+  min-height: 225px;
+  padding: 30px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: white;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #1769aa, #49a8df);
+  box-shadow: 0 12px 28px rgba(23,105,170,.16);
+}
+
+.weather-kicker {
+  font-size: 11px;
+  letter-spacing: 1.3px;
+}
+
+.current-temp {
+  margin: 8px 0;
+  font-size: clamp(48px, 7vw, 68px);
+  font-weight: 800;
+}
+
+.current-weather h2 {
+  margin: 0 0 6px;
+  font-size: 21px;
+}
+
+.feels-like {
+  margin: 0;
+}
+
+.current-icon {
+  font-size: 83px;
+}
+
+.updated {
+  display: grid;
+  gap: 8px;
+  max-width: 210px;
+  font-size: 12px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Weather details */
+
+.section-heading {
+  margin: 32px 0 15px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.weather-card,
+.hour-card,
+.info-panel {
+  padding: 22px;
+  border: 1px solid #e9eef4;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 5px 18px rgba(28,54,82,.035);
+}
+
+.weather-card-icon {
+  font-size: 27px;
+}
+
+.weather-card p {
+  margin: 12px 0 7px;
+  color: #718096;
+  font-size: 13px;
+}
+
+.weather-card h2 {
+  margin: 0;
+  color: #1769aa;
+  font-size: 23px;
+}
+
+/* Hourly forecast */
+
+.hourly-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+}
+
+.hour-card {
+  padding: 15px 8px;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.hour-card p,
+.hour-card small {
+  margin: 0;
+  color: #718096;
+  font-size: 11px;
+}
+
+.hour-card span {
+  font-size: 25px;
+}
+
+.hour-card strong {
+  color: #1769aa;
+}
+
+.data-credit {
+  margin-top: 20px;
+  color: #8491a2;
+  font-size: 11px;
+}
+
+/* Loading and errors */
+
+.status-panel {
+  padding: 18px;
+  margin: 20px 0;
+  border-radius: 10px;
+  background: white;
+  color: #53647a;
+}
+
+.error-panel {
+  color: #a62c2c;
+}
+
+.secondary-button {
+  margin-left: 12px;
+  padding: 8px 12px;
+  border: 1px solid #c9d6e4;
+  border-radius: 7px;
+  background: white;
+}
+
+/* About page */
+
+.narrow-page {
+  width: min(720px, 88%);
+  margin: 55px auto;
+}
+
+.lead {
+  color: #53647a;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.info-panel {
+  margin: 25px 0;
+  padding: 28px;
+}
+
+.info-panel h2 {
+  margin-top: 0;
+}
+
+.stack-list {
+  padding-left: 20px;
+  color: #53647a;
+  line-height: 2;
+}
+
+/* Contact page */
+
+.contact-form {
+  margin-top: 25px;
+  padding: 28px;
+  border: 1px solid #e9eef4;
+  border-radius: 15px;
+  background: white;
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 19px;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.primary-button {
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: #1769aa;
+  color: white;
+  font-weight: 700;
+}
+
+.primary-button:hover {
+  background: #10568f;
+}
+
+.form-status {
+  margin: 16px 0 0;
+  color: #1769aa;
+  line-height: 1.6;
+}
+
+/* Footer */
+
+.site-footer {
+  padding: 22px;
+  text-align: center;
+  background: white;
+  color: #8491a2;
+  font-size: 12px;
+}
+
+/* Responsive design */
+
+@media (max-width: 800px) {
+  .page-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .controls {
+    max-width: 360px;
+  }
+
+  .weather-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hourly-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .current-weather {
+    flex-wrap: wrap;
+  }
+
+  .updated {
+    text-align: left;
+  }
+}
+
+@media (max-width: 520px) {
+  .navbar {
+    padding: 15px 5%;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 2px;
+  }
+
+  .nav-links a {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
+
+  .container {
+    width: 92%;
+    margin: 30px auto;
+  }
+
+  .current-weather {
+    padding: 24px;
+  }
+
+  .current-icon {
+    font-size: 58px;
+  }
+
+  .weather-grid {
+    gap: 10px;
+  }
+
+  .weather-card {
+    padding: 17px;
+  }
+
+  .hourly-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+}
